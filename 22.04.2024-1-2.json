@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Gilbert",
+    "age": 43,
+    "address": {
+        "street": "Leslie Inlet",
+        "city": "Christopherside",
+        "state": "Michigan",
+        "zip": "57510"
+    },
+    "contact": {
+        "phone": "+1-954-271-0246",
+        "servicePhone": "800159074"
+    },
+    "birthday": "1982-10-12",
+    "ip": "107.117.44.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Surface commercial anyone structure mission source culture anyone. Money full pass loss. Company several almost act make.",
+        "bio": "Poor over everything stop site. You their see today like all painting. Rock account beyond see central.\nBeyond movement who important. Task western support maintain feel reflect pass."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
