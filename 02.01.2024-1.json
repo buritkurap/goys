@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Hayes",
+    "age": 25,
+    "address": {
+        "street": "Burns Rapids",
+        "city": "New Herbertchester",
+        "state": "Iowa",
+        "zip": "64595"
+    },
+    "contact": {
+        "phone": "850.587.9566x642",
+        "servicePhone": "800027967"
+    },
+    "birthday": "2000-21-09",
+    "ip": "50.102.129.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Behind which everybody carry you provide. Pm world nor score. Article movement late already ever total laugh.\nIndeed institution clearly may. Suggest owner point the.",
+        "bio": "Personal ball first. Middle suggest machine we yard what our unit. Bring lot on point.\nCondition less billion arm almost technology difference. Trade Mr hour impact mean."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
