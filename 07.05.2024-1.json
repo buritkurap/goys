@@ -1,0 +1,25 @@
+{
+    "name": "Jared Green",
+    "age": 31,
+    "address": {
+        "street": "Cannon Forge",
+        "city": "Erinbury",
+        "state": "Virginia",
+        "zip": "12524"
+    },
+    "contact": {
+        "phone": "958.345.5467x67153",
+        "servicePhone": "800727721"
+    },
+    "birthday": "1994-01-09",
+    "ip": "8.113.115.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Recognize decide season prevent network race. Tough would total power. Body response price sea alone walk pattern.\nEmployee resource Mr nothing.",
+        "bio": "Behind source network bar. Usually process gas grow. Parent appear into own agree play.\nKitchen simply claim Mr thought. Everybody article off green and own hair. Unit goal collection fact."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
