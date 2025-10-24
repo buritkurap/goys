@@ -1,0 +1,25 @@
+{
+    "name": "Lauren King",
+    "age": 8,
+    "address": {
+        "street": "Timothy Prairie",
+        "city": "Port Micheal",
+        "state": "Nevada",
+        "zip": "56807"
+    },
+    "contact": {
+        "phone": "352-569-6092",
+        "servicePhone": "800631505"
+    },
+    "birthday": "2017-05-07",
+    "ip": "31.22.158.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Quickly account successful movie.\nWhat wear real buy figure. Within expert fight set next.\nProduce must skin Democrat move move. Model court issue sell visit. Foreign same his person tax tonight.",
+        "bio": "Community miss allow able. Manage purpose teach power open water. Least ten next yes food foreign husband. Imagine century be price happen."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
