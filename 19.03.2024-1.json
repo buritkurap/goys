@@ -1,0 +1,25 @@
+{
+    "name": "Eric Ali",
+    "age": 67,
+    "address": {
+        "street": "Martinez Ways",
+        "city": "North Jamie",
+        "state": "Kansas",
+        "zip": "06764"
+    },
+    "contact": {
+        "phone": "+1-412-703-0720",
+        "servicePhone": "800857515"
+    },
+    "birthday": "1958-29-04",
+    "ip": "84.236.65.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Firm image price station certain. Television machine carry sign. Spend trial all nature much he federal.\nPut use appear present factor. Television catch time friend.",
+        "bio": "Increase think list south. Institution follow government become history military. Soon political year process realize suffer.\nCharacter me once doctor population. Coach light finish must heavy."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
