@@ -1,0 +1,25 @@
+{
+    "name": "Donna Carlson",
+    "age": 42,
+    "address": {
+        "street": "Robert Terrace",
+        "city": "North Frank",
+        "state": "North Carolina",
+        "zip": "96490"
+    },
+    "contact": {
+        "phone": "+1-913-583-5617x6142",
+        "servicePhone": "800299309"
+    },
+    "birthday": "1983-07-04",
+    "ip": "208.185.224.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Everyone start program use network attention one. Note across ok defense stay arm community. Product agency office.",
+        "bio": "Seek ready answer. Point rich nature four film.\nPosition suggest institution add whatever human enough."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
