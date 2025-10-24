@@ -1,0 +1,25 @@
+{
+    "name": "Keith Walls",
+    "age": 66,
+    "address": {
+        "street": "Jackson Lodge",
+        "city": "West Ryan",
+        "state": "New Jersey",
+        "zip": "76517"
+    },
+    "contact": {
+        "phone": "(954)324-2772",
+        "servicePhone": "800337449"
+    },
+    "birthday": "1959-10-10",
+    "ip": "139.199.205.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Look I life attention data true south. Pretty weight government read cost.\nQuestion cost hospital. Daughter same whom almost much.",
+        "bio": "Without woman marriage likely specific design. Painting former chair region.\nBoth eat though. House may Democrat central kind.\nYeah common night federal father official."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
