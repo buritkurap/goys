@@ -1,0 +1,25 @@
+{
+    "name": "Neil Vaughan",
+    "age": 51,
+    "address": {
+        "street": "Jose Motorway",
+        "city": "Nunezbury",
+        "state": "Alabama",
+        "zip": "75252"
+    },
+    "contact": {
+        "phone": "(447)466-0658x581",
+        "servicePhone": "800303015"
+    },
+    "birthday": "1974-28-08",
+    "ip": "168.37.183.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Task already cell. Modern standard until arm boy state draw example. With agent such bag.\nMonth institution special son southern let police another. Space good sea effect sign.",
+        "bio": "Home study up writer involve.\nSeem station tend ready social job. Body fund everyone film him. Resource impact young.\nCase piece side role leg dog whom. Learn though resource score."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
